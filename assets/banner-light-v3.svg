@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Kawa — game programmer, independent AI researcher, web developer">
+<rect x="0.5" y="0.5" width="1199" height="279" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<text x="64" y="120" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="96" font-weight="700" letter-spacing="-2" fill="#1f2328">Kawa</text>
+<text x="66" y="252" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="600" letter-spacing="2" fill="#656d76">Japan</text>
+
+<rect x="64" y="152" width="305" height="54" rx="27" fill="none" stroke="#1a7f37" stroke-width="2"/>
+<text x="216.5" y="187" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="0.5" fill="#1a7f37">GAME PROGRAMMER</text>
+<rect x="383" y="152" width="450" height="54" rx="27" fill="none" stroke="#1a7f37" stroke-width="2"/>
+<text x="608.0" y="187" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="0.5" fill="#1a7f37">INDEPENDENT AI RESEARCHER</text>
+<rect x="847" y="152" width="280" height="54" rx="27" fill="none" stroke="#1a7f37" stroke-width="2"/>
+<text x="987.0" y="187" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="0.5" fill="#1a7f37">WEB DEVELOPER</text>
+</svg>
